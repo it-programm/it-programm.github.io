@@ -10,13 +10,13 @@
      ------------------------------------------------------------------------ */
   var SITE_CONFIG = {
     // Ссылка на ваш Telegram (открывается при клике «Telegram»)
-    telegram: 'https://t.me/your_telegram',
+    telegram: 'https://t.me/@Malik987123',
     // Номер WhatsApp: только цифры, без «+» и пробелов
-    whatsapp: '79000000000',
+    whatsapp: '79870472410',
     // Ваш email
-    email: 'hello@malik-gazetdinov.ru',
+    email: 'malik.gazetdinot@gmail.com',
     // Название сайта — попадает в текст заявки
-    siteName: 'malik-gazetdinov.ru',
+    siteName: 'it-programm.github.io',
     // Необязательно: URL обработчика формы (Formspree, Getform или свой backend).
     // Пример: 'https://formspree.io/f/xxxxxxxx'
     // Если оставить пустым — заявка откроется в окне с кнопками мессенджеров.
