@@ -1,0 +1,9 @@
+# robots.txt для https://malik-gazetdinov.ru
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+# Убираем utm-метки и идентификаторы рекламы из индекса (Яндекс)
+Clean-param: utm_source&utm_medium&utm_campaign&utm_term&utm_content&yclid&gclid&fbclid /
+
+Sitemap: https://malik-gazetdinov.ru/sitemap.xml
